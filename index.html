@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#020407">
+  <title>CRYOGEN · 引力字符场</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="field" aria-label="引力字符场，拖动调整视角，滚轮缩放，按 H 打开控制面板" tabindex="0"></canvas>
+  <aside id="panel" hidden aria-label="渲染控制">
+    <header><strong id="theme">CRYOGEN</strong><button id="hide" aria-label="隐藏面板">×</button></header>
+    <div id="meter"></div>
+    <div class="modes" id="modes">
+      <button aria-pressed="true">ASCII</button><button>HYBRID</button><button>FLOW</button>
+    </div>
+    <label>配色<select id="palette"><option>CRYOGEN</option><option>CHLORIS</option><option>AMBER</option><option>PELAGIC</option><option>VIOLET</option></select></label>
+    <label>基础网格<select id="quality"><option>Standard · 5 × 7</option><option>High · 4 × 6</option><option selected>Ultra · 3 × 5</option><option>Extreme · 2 × 4</option></select></label>
+    <div id="sliders"></div>
+    <div class="actions"><button id="pause">暂停</button><button id="full">全屏</button><button id="reset">重置</button></div>
+    <footer>拖动调视角 · 滚轮缩放 · 双击全屏<br>H 面板　空格 暂停　C 配色　F 全屏<br>＋ / － 调整字符大小　R 重置</footer>
+  </aside>
+  <p id="notice" hidden></p>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
